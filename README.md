@@ -216,8 +216,9 @@ Las rutas publicas (registro, login, catalogo) estan configuradas en `SecurityCo
 ## Documentacion de la API
 
 Con la aplicacion corriendo, la documentacion interactiva de Swagger esta disponible en:
-...
+```
 http://localhost:8080/swagger-ui.html
+```
 ---
 
 ## Como ejecutar el proyecto
